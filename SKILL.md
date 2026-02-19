@@ -3,8 +3,9 @@ name: bureaucratic-nightmare-decoder
 description: Decode and explain how bureaucratic systems operate to frustrate, obstruct, and perpetuate themselves—using frameworks from *The Trial* and *The Castle* to illuminate the logic beneath the apparent...
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.3518
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - bureaucratic-nightmare-decoder
